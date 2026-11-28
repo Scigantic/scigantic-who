@@ -13,6 +13,10 @@
 
 Query the WHO [Global Health Observatory](https://www.who.int/data/gho) from Python: every indicator, from a public parquet mirror over DuckDB, with WHO's codes decoded. No API key, no download, no local database.
 
+Browse more open scientific datasets in the [Scigantic catalog](https://scigantic.com).
+
+## Quickstart
+
 ```python
 import scigantic_who as who
 
