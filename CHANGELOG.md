@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.2
+
+Metadata and docs only. The only code change is the version in the User-Agent string.
+
+- Add a Documentation URL to the package metadata.
+- README: add a Quickstart heading and a link to the Scigantic catalog.
+- CI: least-privilege token permissions.
+
 ## 0.1.1
 
 - Fix: inside a Jupyter kernel without ipywidgets, DuckDB rejects
